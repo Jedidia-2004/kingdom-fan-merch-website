@@ -1,0 +1,28 @@
+.card {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.card:hover,
+.card:focus-within {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 0.75rem 1.5rem rgb(0 0 0 / 15%);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 0.2rem solid #ffc107;
+  outline-offset: 0.2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card:hover,
+  .card:focus-within {
+    transform: none;
+  }
+}
